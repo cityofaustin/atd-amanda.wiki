@@ -1,1 +1,0 @@
-[Reset AMANDA Password](https://apps.austintexas.gov/eas/amanda_pw_reset/confirm_user.cfm)
