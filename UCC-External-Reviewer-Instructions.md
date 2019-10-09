@@ -1,11 +1,11 @@
-## Setting Up the People Record
+## Setting Up the People Record in AMANDA
 1. Open the Internet User people record
 2. Click on the Personal Info Tab
 3. Update ‘Is External Reviewer’ info to Yes
 4. Press Save
 ![](https://github.com/cityofaustin/atd-amanda/blob/master/ER.1.jpg)
 
-## Folder Requirements
+## AMANDA Folder Requirements
 * Folder status must be: In Review
 * Attachment Type must be: External Review
 
