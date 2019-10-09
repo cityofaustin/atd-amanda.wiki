@@ -8,7 +8,7 @@
 ## AMANDA Folder Requirements
 * Folder status must be: In Review
 * Attachment Type must be: External Review
-
+![](https://github.com/cityofaustin/atd-amanda/blob/master/er2.jpg)
 
 ## Customer Instructions
     * _The customer will need the folder ROW ID, or the UCC #_
