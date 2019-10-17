@@ -11,3 +11,7 @@
 2. In the **Include** field, select No
 3. Click the **Save** button
     * You may have to refresh the user's task list to see the change take effect 
+
+![](https://github.com/cityofaustin/atd-amanda/blob/master/media/AMANDA_commenttab.jpg)
+
+![](https://github.com/cityofaustin/atd-amanda/blob/master/media/AMANDA_commenttasklist.jpg)
